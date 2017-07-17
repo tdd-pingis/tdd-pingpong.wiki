@@ -1,4 +1,4 @@
-Welcome to the tdd-pingpong wiki! Testing.
+Welcome to the tdd-pingpong wiki!
 
 Eka palaveri:
 

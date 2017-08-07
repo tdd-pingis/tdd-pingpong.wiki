@@ -1,5 +1,3 @@
-# TMC Sandbox Submission Flow
-
 TL;DR: User POSTs to `/task`, submission is sent to TMC sandbox, sandbox POSTs to `/submission-result`.
 
 ## `/task` in TaskController

@@ -9,7 +9,7 @@ Currently, our project utilizes Hibernate (in-memory database). In development t
 ## Terminology / main entities__:
 
 ## 1. Blueprints/Base-types 
-### __Task__
+## __Task__
 #### Description:
 `Task` is the most basic entity of the TDD-pingpong. It describes a single assignment that the user is supposed to implement at one time. In the beginner levels each task is constrained to represent a single method. For example `Test 
     
@@ -37,7 +37,7 @@ Currently, our project utilizes Hibernate (in-memory database). In development t
 
 ---
 
-### __Challenge__
+## __Challenge__
 #### Description
 Challenge represents a given sequence of tasks. This sequence forms a coherent set of tasks/assignments that can build upon one another. Challenges help users to see their own progress and incentivices them to complete a given sequence. Tasks inside a given challenge are designed to be implemented in ascending difficulty order. 
 
@@ -66,12 +66,12 @@ Random mumbling:
 
 ---
 
-### 2. Actual instances
-###__ChallengeInstance__: 
+## 2. Actual instances
+## __ChallengeInstance__: 
 #### Description: 
 Instance of a given Challenge, will be deprecated
 
-###__TaskInstance__: 
+## __TaskInstance__: 
 #### Description: 
 Instance of a given Task, includes code that the user has written to the editor. TaskInstance is saved to the database when the solution is submitted by the user. 
 
@@ -94,7 +94,7 @@ Instance of a given Task, includes code that the user has written to the editor.
 
 --- 
 
-### __TmcSubmission__
+## __TmcSubmission__
 #### Description
 TmcSubmission includes necessary information for the submission of completed assignment to the TMC server, and later on retrieval of acquired feedback from the server. It also has a direct OneToOne relation to the TaskImplementation containing the actual code.
 
@@ -122,7 +122,7 @@ TmcSubmission includes necessary information for the submission of completed ass
 
 ---
 
-### __User__
+## __User__
 #### Description
 Objects of class `User` represent both admins of the system and players of the game. Difference in privileges between the two is determined by the `boolean administrator`
 

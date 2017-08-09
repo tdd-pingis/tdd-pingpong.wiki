@@ -75,9 +75,9 @@ Instance of a given Challenge, will be deprecated
 #### Description: 
 Instance of a given Task, includes code that the user has written to the editor. TaskInstance is saved to the database when the solution is submitted by the user. 
 
-´long id´ 
+`long id` 
 
-´String code´ - actual code/solution submitted by the user 
+`String code` - actual code/solution submitted by the user 
 
 `float rating` - rating based on peer-review. 
 

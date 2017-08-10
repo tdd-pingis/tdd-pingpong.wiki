@@ -1,5 +1,5 @@
 # TDD-PingPong Database Architecture
-Currently, our project utilizes Hibernate (in-memory database). In development the db is initialized with example data each time at the startup by executing a service `DataImporter.java`. Example data resides in the [src/main/resources/exampledata/dummychallenges.json](https://github.com/tdd-pingis/tdd-pingpong/blob/master/src/main/resources/exampledata/dummychallenges.json)-file. See our latest database schema: 
+Currently, our project utilizes H2 (in-memory database written in Java). In development the db is initialized with example data each time at the startup by executing a service `DataImporter.java`. Example data resides in the [src/main/resources/exampledata/dummychallenges.json](https://github.com/tdd-pingis/tdd-pingpong/blob/master/src/main/resources/exampledata/dummychallenges.json)-file. See our latest database schema: 
 
 
 ![](https://github.com/tdd-pingis/tdd-pingpong/blob/master/docs/database_schema.png)

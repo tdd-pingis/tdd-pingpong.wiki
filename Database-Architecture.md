@@ -6,12 +6,13 @@ Currently, our project utilizes H2 (in-memory database written in Java). In deve
 
 ---
 
-## Terminology / main entities__:
+## Terminology / truth.txt:
 
 ## 1. Blueprints/Base-types 
 ## __Task__
 #### Description:
-`Task` is the most basic entity of the TDD-pingpong. It describes a single assignment that the user is supposed to implement at one time. In the beginner levels each task is constrained to represent a single method. For example `Test 
+`Task` is the most basic entity of the TDD-pingpong. It describes a single assignment that the user is supposed to implement at one time. In the beginner levels each task is constrained to represent a single method. 
+Example: "Write test-case for a method `multiply(int x, int y)`"
     
 #### Attributes:
 `long id`
@@ -20,7 +21,7 @@ Currently, our project utilizes H2 (in-memory database written in Java). In deve
 
 `String desc` - description of assignment
 
-`ImplementationType type` - determines if the given assignment is of type `IMPLEMENTATION` (implement given tests) or `TEST` (create tests for a given assignment)
+`InstanceType type` - determines if the given assignment is of type `IMPLEMENTATION` (implement given tests) or `TEST` (create tests for a given assignment)
 
 `String codeStub` - template-code for the assignment
 
@@ -96,7 +97,7 @@ Instance of a given Task, includes code that the user has written to the editor.
 
 ## __TmcSubmission__
 #### Description
-TmcSubmission includes necessary information for the submission of completed assignment to the TMC server, and later on retrieval of acquired feedback from the server. It also has a direct OneToOne relation to the TaskImplementation containing the actual code.
+TmcSubmission includes necessary information for the submission of completed assignment to the TMC server, and later on retrieval of acquired feedback from the server. It also has a direct OneToOne relation to the TaskInstance containing the actual code.
 
 #### Attributes:
 `UUID id`
@@ -138,11 +139,7 @@ Objects of class `User` represent both admins of the system and players of the g
 `int level` - determines current level of mastery and also determines which new tasks and challenges become available
 
 #### Relation to other Objects:
-`List<TaskImplementation> taskImplementations`
-
-`List<ChallengeImplementation> testedChallenges`
-
-`List<ChallengeImplementation> implementedChallenges`
+`List<TaskInstance> TaskInstances`
 
 `List<Challenge> authoredChallenges`
 

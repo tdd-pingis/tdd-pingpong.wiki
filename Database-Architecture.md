@@ -91,9 +91,9 @@ Instance of a given Task, includes code that the user has written to the editor.
 
 --- 
 
-## __TmcSubmission__
+## __Submission__
 #### Description
-TmcSubmission includes necessary information for the submission of completed assignment to the TMC server, and later on retrieval of acquired feedback from the server. It also has a direct OneToOne relation to the TaskInstance containing the actual code.
+Submission includes necessary information for the submission of completed assignment to the TMC server, and later on retrieval of acquired feedback from the server. It also has a direct OneToOne relation to the TaskInstance containing the actual code.
 
 #### Attributes:
 `UUID id`

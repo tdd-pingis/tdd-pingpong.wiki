@@ -1,4 +1,3 @@
-WIP  
 To run the **dev profile** Cucumber tests locally you need:  
 **Geckodriver 0.18.0** in your PATH from https://github.com/mozilla/geckodriver/releases  
 **Firefox 54.0** or greater  

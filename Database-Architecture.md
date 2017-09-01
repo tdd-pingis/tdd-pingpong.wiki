@@ -104,7 +104,7 @@ Submission includes necessary information for the submission of completed assign
 
 `String stdout` - not relevant
 
-`TmcSubmissionStatus status` - is used in tracking of the submissions' state in relation to the tests that are executed at the TMC server. Available states: PENDING, FINISHED, TIMEOUT, FAILED. Is set to finished when tests are executed, data has been received and stored in the client-side.
+`SubmissionStatus status` - is used in tracking of the submissions' state in relation to the tests that are executed at the TMC server. Available states: PENDING, FINISHED, TIMEOUT, FAILED. Is set to finished when tests are executed, data has been received and stored in the client-side.
 
 `String testOutput` - includes all the necessary information needed to form the user feedback and determine if the solution to the assignment was valid.
 

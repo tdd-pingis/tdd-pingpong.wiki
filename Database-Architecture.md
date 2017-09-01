@@ -68,10 +68,6 @@ Random mumbling:
 ---
 
 ## 2. Actual instances
-## __ChallengeInstance__: 
-#### Description: 
-Instance of a given Challenge, will be deprecated
-
 ## __TaskInstance__: 
 #### Description: 
 Instance of a given Task, includes code that the user has written to the editor. TaskInstance is saved to the database when the solution is submitted by the user. 
